@@ -2,6 +2,8 @@
 
 Check that the copies you supply still match your source data, and catch review dates that moved with nothing in the data to show a recheck.
 
+**[Try it in your browser →](https://honestykits.com/#parity-kit)** · Part of [honesty kits](https://github.com/lkopietz3-byte/honesty-kits), a family of small checks for the claims an AI product makes.
+
 This README is long, and npm cuts it off partway. If the page stops early, read the [full version on GitHub](https://github.com/lkopietz3-byte/parity-kit/blob/main/README.md).
 
 Zero dependencies, TypeScript, Node 20 or newer. It reads no files, makes no network calls and reads no clock unless you give it a time. MIT license.
